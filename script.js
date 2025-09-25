@@ -20,7 +20,7 @@ function eachRoundResult(userChoice) {
     
     if (roundWinner(userChoice, computerChoice)) {
         playerScore++;
-        return `Player won the round! ${userChoice} beats ${computerChoice}`;
+        return `You won the round! ${userChoice} beats ${computerChoice}`;
     } else if (userChoice === computerChoice) {
         return `Game-Tie! you both selected ${userChoice}`;
     } else{
@@ -42,7 +42,7 @@ function displayResult(userChoice) {
     computerScoreSpan.innerText = computerScore;
 
     if (playerScore === 5) {
-        gameResultText.innerText = `Player has won the game with ${playerScore} points`;
+        gameResultText.innerText = `You won the game with ${playerScore} points`;
         resetButton.style.display = "block";
         displayOptions.style.display = "none";
     } else if (computerScore === 5) {
