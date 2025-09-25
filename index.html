@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Rock Paper Scissors</h1>
+
+  <!-- Scoreboard -->
+  <div class="score-container">
+    <div class="score">Player: <span id="player-score">0</span></div>
+    <div class="score">Computer: <span id="computer-score">0</span></div>
+  </div>
+
+  <!-- Round results -->
+  <div class="results-container">
+    <p id="results-msg"></p>
+    <p id="winner-msg"></p>
+  </div>
+
+  <!-- Game options -->
+  <div class="options-container">
+    <button id="Rbtn">Rock</button>
+    <button id="Pbtn">Paper</button>
+    <button id="Sbtn">Scissors</button>
+  </div>
+
+  <!-- Reset button -->
+  <button id="reset-game-btn" class="btn" onclick="resetGame()">Reset Game</button>
+
+  <!--Details Element-->
+  <details class="rules-container">
+    <summary>Rules to the game</summary>
+
+    <p>You will be playing against the computer.</p>
+    <p>You can choose between Rock, Paper, and Scissors.</p>
+    <p>The first one to five points wins a game.</p><br>
+
+    <p>Here are the rules to getting a point in the game:</p>
+    <ul>
+      <li>Rock beats Scissors</li>
+      <li>Scissors beats Paper</li>
+      <li>Paper beats Rock</li>
+    </ul><br>
+    <p>
+      If the player and computer choose the same option (Ex. Paper and
+      Paper), then no one gets the point.
+    </p>
+    </details>
+  <footer>RPS by <a href="rouzzlife.github.io/KDS/" target="_blank">KDS(KrouzzDigitalServices)</a></footer>
+  <!-- JS script -->
+  <script src="script.js"></script>
+</body>
+</html>

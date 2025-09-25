@@ -1,0 +1,250 @@
+/* Global reset and font */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  max-width: 200vh;
+  background-color: #c9d2fc;
+  color: #000;
+  text-align: center;
+  border: solid 20px;
+  border-color: #feac32;
+  border-radius: 0.5rem;
+  padding: 25px;
+}
+
+h1 {
+  margin: 20px 200px;
+  border-radius: 1rem;
+  padding: 20px;
+  font-family: "Roboto", sans-serif;
+  background: #000;
+  color: #c9d2fc;
+}
+
+.score-container {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+  font-size: 1.2rem;
+}
+
+.score {
+  font-weight: 500;
+}
+
+.results-container {
+  margin: 15px 0;
+  font-size: 1.3rem;
+}
+
+.options-container {
+  margin: 20px 0;
+}
+
+/* Shared button styles */
+.options-container button {
+  cursor: pointer;
+  width: 100px;
+  margin: 10px;
+  padding: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+/* Unique colors */
+#Rbtn {
+  background: #e63946; /* red */
+}
+#Pbtn {
+  background: #457b9d; /* blue */
+}
+#Sbtn {
+  background: #2a9d8f; /* teal */
+}
+
+/* Hover effect */
+.options-container button:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+
+.btn {
+  cursor: pointer;
+  width: 100px;
+  margin: 10px;
+  padding: 10px;
+  font-weight: 500;
+  color: #0a0a23;
+  background-color: #feac32;
+  border: 3px solid #feac32;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  background-color: #ffcc4c;
+  transform: scale(1.05);
+}
+
+#winner-msg {
+  margin-top: 15px;
+}
+
+#reset-game-btn {
+  display: none; /* hidden at start */
+  margin: 20px auto;
+}
+
+.rules-container {
+    padding: 10px 0;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: 200px;
+    margin-right: 200px;
+    border-radius: 15px;
+    background-color: #000;
+    color: #c9d2fc;
+}
+
+footer {
+    font-family: "Roboto", sans-serif;
+    background: #000;
+    color: #c9d2fc;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 0.5rem;
+    padding: 10px;
+}
+
+footer > a {
+    text-decoration: none;
+    color: #c9d2fc;
+}
+
+/* --- Mobile Responsive Styles --- */
+@media (max-width: 600px) {
+  body {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  h1 {
+    display: inline-block;   /* shrink background to fit content */
+    padding: 8px 15px;
+    margin: 10px auto;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    background: #000;        /* black background */
+    color: #c9d2fc;          /* same as body background for contrast */
+  }
+
+  .score-container {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 1rem;
+  }
+
+  .results-container {
+    font-size: 1rem;
+    padding: 5px;
+  }
+
+  .btn {
+    width: 70px;
+    padding: 6px 8px;
+    margin: 5px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+  }
+
+  .rules-container {
+    margin: 10px;
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+
+  footer {
+    display: inline-block;   /* shrink background to fit text */
+    margin: 15px auto;
+    padding: 5px 12px;
+    border-radius: 6px;
+    background: #000;        /* black background */
+    color: #c9d2fc;          /* same as body background */
+    font-size: 0.8rem;
+  }
+
+  footer > a {
+    text-decoration: none;
+    color: #c9d2fc;          /* same body background color */
+  }
+}
+
+/* --- Mobile Responsive Styles --- */
+@media (max-width: 790px) {
+  body {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  h1 {
+    display: inline-block;   /* shrink background to fit content */
+    padding: 8px 15px;
+    margin: 10px auto;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    background: #000;        /* black background */
+    color: #c9d2fc;          /* same as body background for contrast */
+  }
+
+  .score-container {
+    flex-direction: column;
+    gap: 5px;
+    font-size: 1rem;
+  }
+
+  .results-container {
+    font-size: 1rem;
+    padding: 5px;
+  }
+
+  .btn {
+    width: 70px;
+    padding: 6px 8px;
+    margin: 5px;
+    font-size: 0.8rem;
+    border-radius: 6px;
+  }
+
+  .rules-container {
+    margin: 10px;
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+
+  footer {
+    display: inline-block;   /* shrink background to fit text */
+    margin: 15px auto;
+    padding: 5px 12px;
+    border-radius: 6px;
+    background: #000;        /* black background */
+    color: #c9d2fc;          /* same as body background */
+    font-size: 0.8rem;
+  }
+
+  footer > a {
+    text-decoration: none;
+    color: #c9d2fc;          /* same body background color */
+  }
+}
